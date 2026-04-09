@@ -1,0 +1,145 @@
+/* 🌟 Global Styles */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+/* 🌟 Container */
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* 🌟 Title */
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* 🌟 Button */
+button {
+  border: none;
+  padding: 8px 14px;
+  margin: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+/* Add Button */
+button:first-of-type {
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  color: white;
+}
+
+button:first-of-type:hover {
+  transform: scale(1.05);
+}
+
+/* Edit Button */
+button:nth-child(1) {
+  background: #ffc107;
+  color: black;
+}
+
+button:nth-child(1):hover {
+  background: #e0a800;
+}
+
+/* Delete Button */
+button:nth-child(2) {
+  background: #dc3545;
+  color: white;
+}
+
+button:nth-child(2):hover {
+  background: #b02a37;
+}
+
+/* 🌟 Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+thead {
+  background: linear-gradient(45deg, #36d1dc, #5b86e5);
+  color: white;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+}
+
+tbody tr {
+  background: #f8f9fa;
+  transition: 0.3s;
+}
+
+tbody tr:hover {
+  background: #e9ecef;
+  transform: scale(1.01);
+}
+
+/* 🌟 Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #5b86e5;
+  box-shadow: 0 0 5px rgba(91, 134, 229, 0.5);
+}
+
+/* 🌟 Modal Styling */
+.ReactModal__Content {
+  border-radius: 12px !important;
+  padding: 25px !important;
+  max-width: 400px;
+  margin: auto;
+}
+
+.ReactModal__Overlay {
+  background: rgba(0, 0, 0, 0.6) !important;
+}
+
+/* 🌟 Form Button */
+form button {
+  width: 100%;
+  background: linear-gradient(45deg, #28a745, #218838);
+  color: white;
+  margin-top: 10px;
+}
+
+form button:hover {
+  transform: scale(1.05);
+}
+
+/* 🌟 Responsive */
+@media (max-width: 768px) {
+  table {
+    font-size: 12px;
+  }
+
+  .container {
+    padding: 15px;
+  }
+}
