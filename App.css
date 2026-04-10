@@ -1,145 +1,138 @@
-/* 🌟 Global Styles */
+/* 🌙 Dark Theme Background */
 body {
   margin: 0;
   font-family: "Poppins", sans-serif;
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  min-height: 100vh;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  color: white;
 }
 
-/* 🌟 Container */
-.container {
-  max-width: 1100px;
-  margin: 40px auto;
-  background: #ffffff;
-  padding: 25px;
-  border-radius: 12px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+/* 🌟 Center Layout */
+#center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  padding: 30px;
 }
 
-/* 🌟 Title */
+/* 🌟 Heading */
 h1 {
-  text-align: center;
-  color: #333;
-  margin-bottom: 20px;
+  font-size: 34px;
+  letter-spacing: 1px;
 }
 
-/* 🌟 Button */
+/* 💎 Glass Card Effect */
+.glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* 📊 Table Styling */
+table {
+  width: 90%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+/* Header */
+th {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 14px;
+  font-size: 16px;
+}
+
+/* Rows */
+td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Hover effect */
+tr:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* 🎯 Buttons */
 button {
+  padding: 6px 14px;
+  border-radius: 20px;
   border: none;
-  padding: 8px 14px;
-  margin: 5px;
-  border-radius: 6px;
   cursor: pointer;
-  font-weight: 500;
+  font-weight: bold;
   transition: 0.3s;
 }
 
-/* Add Button */
-button:first-of-type {
+/* Edit */
+button:first-child {
   background: linear-gradient(45deg, #00c6ff, #0072ff);
   color: white;
 }
 
-button:first-of-type:hover {
+button:first-child:hover {
   transform: scale(1.05);
 }
 
-/* Edit Button */
-button:nth-child(1) {
-  background: #ffc107;
-  color: black;
-}
-
-button:nth-child(1):hover {
-  background: #e0a800;
-}
-
-/* Delete Button */
-button:nth-child(2) {
-  background: #dc3545;
+/* Delete */
+button:last-child {
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
   color: white;
 }
 
-button:nth-child(2):hover {
-  background: #b02a37;
+button:last-child:hover {
+  transform: scale(1.05);
 }
 
-/* 🌟 Table Styling */
-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 20px;
-  overflow: hidden;
-  border-radius: 10px;
+/* 🧾 Form */
+form {
+  width: 350px;
+  padding: 25px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
 }
 
-thead {
-  background: linear-gradient(45deg, #36d1dc, #5b86e5);
-  color: white;
-}
-
-th, td {
-  padding: 12px;
-  text-align: center;
-}
-
-tbody tr {
-  background: #f8f9fa;
-  transition: 0.3s;
-}
-
-tbody tr:hover {
-  background: #e9ecef;
-  transform: scale(1.01);
-}
-
-/* 🌟 Inputs */
+/* Inputs */
 input {
   width: 100%;
   padding: 10px;
-  margin: 8px 0;
-  border-radius: 6px;
-  border: 1px solid #ccc;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
   outline: none;
-  transition: 0.3s;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
 }
 
+/* Placeholder */
+input::placeholder {
+  color: #ddd;
+}
+
+/* Focus */
 input:focus {
-  border-color: #5b86e5;
-  box-shadow: 0 0 5px rgba(91, 134, 229, 0.5);
+  box-shadow: 0 0 8px #00c6ff;
 }
 
-/* 🌟 Modal Styling */
-.ReactModal__Content {
-  border-radius: 12px !important;
-  padding: 25px !important;
-  max-width: 400px;
-  margin: auto;
-}
-
-.ReactModal__Overlay {
-  background: rgba(0, 0, 0, 0.6) !important;
-}
-
-/* 🌟 Form Button */
+/* Submit Button */
 form button {
   width: 100%;
-  background: linear-gradient(45deg, #28a745, #218838);
-  color: white;
   margin-top: 10px;
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
 }
 
-form button:hover {
-  transform: scale(1.05);
-}
-
-/* 🌟 Responsive */
+/* 📱 Responsive */
 @media (max-width: 768px) {
   table {
-    font-size: 12px;
+    width: 100%;
+    font-size: 14px;
   }
 
-  .container {
-    padding: 15px;
+  form {
+    width: 90%;
   }
 }
